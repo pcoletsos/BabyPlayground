@@ -1,29 +1,51 @@
-# BabyPlayground
+# BabyPlayground for Android
 
-Welcome to BabyPlayground! This repository is a collection of interactive experiments and activities aimed at young children and babies. The initial focus of the project is to create a reactive web page for babies to play with, but the project will be expanded to include other activities and experiments that promote early learning and development.
+Welcome to BabyPlayground! This repository is an Android application containing a collection of interactive activities aimed at young children and babies.
 
-## Getting Started
+## Overview
 
-To get started with the reactive web page, simply open the `random-page-react.html` file in your web browser. Once the page is open, you can press any key or click anywhere on the page to see the background color change randomly.
+This project is a native Android application built with **Kotlin** and **Jetpack Compose**. It is designed to be:
+- **Offline-first**: No internet required.
+- **Tracking-free**: No analytics or data collection.
+- **Baby-friendly**: Large touch targets, simple navigation, and "Parent Gate" protection.
 
-## Additional Experiments
+## Features
 
-As mentioned, the goal of this project is to expand beyond the reactive web page and include other activities and experiments that are designed for young children and babies. Some possible ideas for future experiments include:
+- **Activity Grid**: Easy to navigate home screen with large icons.
+- **Parent Gate**: Simple math challenge to prevent accidental exit or settings changes.
+- **Settings**: Customizable experience (Sound, High Contrast, Calm Mode).
+- **Placeholder Activities**: Foundation for future interactive experiments.
 
-* Simple games that promote hand-eye coordination and problem-solving skills
-* Interactive stories and picture books that can be read and explored with the help of a caregiver
-* Audio and visual stimuli designed to stimulate and engage young children's senses
-* Developmental activities and exercises aimed at promoting early learning and cognitive development
+## Building and Running
 
-## Contributing
+### Prerequisites
+- Android Studio Iguana or newer (recommended).
+- JDK 17.
 
-If you have an idea for an experiment or activity that would be a good fit for this project, please feel free to contribute! Simply fork this repository, make your changes, and submit a pull request. All contributions are welcome and appreciated.
+### Steps
+1.  Open the project in Android Studio.
+2.  Sync Gradle (it should happen automatically).
+3.  Select the `app` configuration.
+4.  Run on an Emulator or Physical Device.
+
+## Project Structure
+
+- `app/src/main/java/com/babyplayground/app/`
+  - `ui/home/`: Home screen and activity grid.
+  - `ui/settings/`: Settings screen with DataStore integration.
+  - `ui/activities/`: Placeholder screens for all planned activities.
+  - `ui/components/`: Reusable UI components (BigButton, ActivityCard, ParentGate).
+  - `ui/theme/`: Jetpack Compose design system.
+  - `data/`: DataStore repository.
+
+## Contribution
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to add new activities.
+
+## Legacy Web Version
+
+The original HTML/JS experiments have been moved to the `web-legacy/` directory. The Android app is now the primary focus of this repository.
 
 ## License
 
-This project is licensed under the MIT License - see the <ins>LICENSE</ins> file for details.
-
-## Acknowledgments
-
-* This project was inspired by my own experiences as a parent and my desire to create fun and engaging activities for my child.
-* Thanks to OpenAI for training ChatGPT, the language model that provided the initial code for the reactive web page.
+This project is licensed under the MIT License - see the `LICENSE` file for details.

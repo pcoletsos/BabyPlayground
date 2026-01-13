@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+   In this file you can specify which files/directories should be backed up.
+   By default, everything is backed up except the things defined in the docs.
+   This can be changed by using <include> and <exclude> tags.
+   See https://developer.android.com/guide/topics/data/autobackup
+    -->
+</full-backup-content>
