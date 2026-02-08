@@ -3,6 +3,10 @@ plugins {
     alias(libs.plugins.jetbrains.kotlin.android)
 }
 
+kotlin {
+    jvmToolchain(21)
+}
+
 android {
     namespace = "com.babyplayground.app"
     compileSdk = 34
